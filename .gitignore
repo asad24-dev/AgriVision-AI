@@ -1,0 +1,28 @@
+# Python cache and virtual environments
+__pycache__/
+venv/
+.venv/
+env/
+.env
+data.zip
+
+# Large data folders
+# We ignore the entire data directory...
+data/
+# ...but we explicitly make an exception for our small, important CSV config file!
+!data/recommendations.csv
+
+# Generated model files
+models/
+
+# IDE and OS-specific files
+.vscode/
+.idea/
+.DS_Store
+*.pyc
+
+# Jupyter / Colab Notebook checkpoints
+.ipynb_checkpoints
+
+# Log files
+*.log
